@@ -200,6 +200,22 @@ const projects: Project[] = [
     githubUrl: "https://github.com/razazaheer12/weather-flow-app",
   },
   {
+    title: "HabitFlow",
+    description:
+      "A mobile-first, local-first PWA for daily habit tracking, streak protection, micro-journaling, and GitHub-style consistency analytics with offline support and JSON backup/restore.",
+    image: "/projects/habitflow.webp",
+    tech: [
+      "React 19",
+      "TypeScript 6",
+      "Vite 8",
+      "Tailwind CSS v4",
+      "React Router 7",
+      "PWA",
+    ],
+    liveUrl: "https://habitflow-space.vercel.app/",
+    githubUrl: "https://github.com/razazaheer12/HabitFlow",
+  },
+  {
     title: "PDF-Shift-Engine (MyPDF Online Toolkit)",
     description:
       "A fast and modern PDF toolkit for PDF to Word (.docx) and Word to PDF conversions, powered by server-side stream processing through CloudConvert, with persistent conversion history and a clean light UI.",
